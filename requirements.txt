@@ -1,0 +1,18 @@
+# Natural Language Processing
+underthesea
+
+# Data Processing
+pandas
+numpy
+
+# Web Scraping
+feedparser
+requests
+beautifulsoup4
+
+# Data Visualization
+matplotlib
+seaborn
+
+# File Processing
+openpyxl

@@ -1,0 +1,128 @@
+{
+  "method": "Simple Frequency Counting (v1)",
+  "accuracy": 0.8,
+  "correct": 16,
+  "total": 20,
+  "predictions": [
+    {
+      "title": "Ngân_hàng cho vay hơn 18,4 triệu tỉ đồng",
+      "true": "kinh-te",
+      "predicted": "thoi-su",
+      "correct": false
+    },
+    {
+      "title": "MM Mega_Market Việt_Nam tăng 30 % hàng hóa Tết Bính_Ngọ , khuyến_mãi dài 40 ngày",
+      "true": "kinh-te",
+      "predicted": "kinh-te",
+      "correct": true
+    },
+    {
+      "title": "Khu nam_TP.HCM - ' Vùng an_toàn nhất ' của dòng tiền dài_hạn",
+      "true": "kinh-te",
+      "predicted": "kinh-te",
+      "correct": true
+    },
+    {
+      "title": "Khởi_tố , bắt tạm giam tài_xế ' chuyến xe bão_táp ' ở Đồng_Tháp",
+      "true": "thoi-su",
+      "predicted": "thoi-su",
+      "correct": true
+    },
+    {
+      "title": "Agribank làm đầu_mối thu_xếp khoản tín_dụng cho dự_án Vành_đai 4 - Vùng thủ_đô Hà_Nội",
+      "true": "kinh-te",
+      "predicted": "thoi-su",
+      "correct": false
+    },
+    {
+      "title": "Chính_sách nhà ở cho người thu_nhập trung_bình trên 20 triệu đồng / tháng",
+      "true": "thoi-su",
+      "predicted": "thoi-su",
+      "correct": true
+    },
+    {
+      "title": "Đấu_giá 40 lô đất trung_tâm Măng_Đen , thu gần 270 tỉ đồng",
+      "true": "thoi-su",
+      "predicted": "thoi-su",
+      "correct": true
+    },
+    {
+      "title": "Phó thủ_tướng chỉ_đạo chuẩn_bị Diễn_đàn Kinh_tế mùa thu 2026 ngay đầu năm",
+      "true": "kinh-te",
+      "predicted": "kinh-te",
+      "correct": true
+    },
+    {
+      "title": "Khánh_Hòa khởi_công 2 dự_án nhà ở xã_hội quy_mô hơn 1.700 căn",
+      "true": "thoi-su",
+      "predicted": "thoi-su",
+      "correct": true
+    },
+    {
+      "title": "Kinh_ngạc với hệ_sinh_thái nông_nghiệp của tỉ_phú Trần_Bá_Dương",
+      "true": "kinh-te",
+      "predicted": "kinh-te",
+      "correct": true
+    },
+    {
+      "title": "Đà_Nẵng : Xử_phạt người đăng bình_luận sai sự_thật về lãnh_đạo cấp cao",
+      "true": "thoi-su",
+      "predicted": "thoi-su",
+      "correct": true
+    },
+    {
+      "title": "Camera AI Hà_Nội sẽ ‘ phạt nguội ’ cả trật_tự đô_thị , vệ_sinh môi_trường",
+      "true": "thoi-su",
+      "predicted": "thoi-su",
+      "correct": true
+    },
+    {
+      "title": "Bị phạt 30 triệu khi bán hàng online không thông_báo website thương_mại_điện_tử",
+      "true": "kinh-te",
+      "predicted": "kinh-te",
+      "correct": true
+    },
+    {
+      "title": "Hà_Nội phân_luồng giao_thông nhiều tuyến đường từ 16 giờ chiều nay",
+      "true": "thoi-su",
+      "predicted": "thoi-su",
+      "correct": true
+    },
+    {
+      "title": "Bước chuyển mạnh_mẽ cho khoa_học , công_nghệ",
+      "true": "kinh-te",
+      "predicted": "thoi-su",
+      "correct": false
+    },
+    {
+      "title": "Đón tin_vui đầu năm , nông_sản_phá kỷ_lục 70 tỉ USD",
+      "true": "kinh-te",
+      "predicted": "kinh-te",
+      "correct": true
+    },
+    {
+      "title": "Điều gì tạo ra biên_lợi_nhuận cao của MCH ?",
+      "true": "kinh-te",
+      "predicted": "kinh-te",
+      "correct": true
+    },
+    {
+      "title": "Quảng_Trị : Điều_động 78 sĩ_quan quân_đội về Ban_Chỉ_huy quân_sự cấp xã",
+      "true": "thoi-su",
+      "predicted": "thoi-su",
+      "correct": true
+    },
+    {
+      "title": "Triệt_xóa đường_dây cho vay qua Zalo , Facebook ... với lãi_suất ' cắt_cổ ' 869 % / năm",
+      "true": "thoi-su",
+      "predicted": "kinh-te",
+      "correct": false
+    },
+    {
+      "title": "Quân_khu 3 điều 400 người làm Chỉ_huy trưởng Ban CHQS các xã , phường , đặc khu",
+      "true": "thoi-su",
+      "predicted": "thoi-su",
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,3868 @@
+[
+  {
+    "text": "cùng một kiến thức nhưng cách truyền đạt của thầy dễ hiểu hơn , phù hợp với đại đa số sinh viên và tất nhiên là hữu dụng cho các môn khác chứ không hề lan man , thiếu trọng tâm như các giảng viên toán khác .",
+    "true_label": 1,
+    "predicted_label": 0,
+    "score": -0.22199999999999998,
+    "correct": false,
+    "word_scores": [
+      {
+        "word": "một",
+        "score": -0.333
+      },
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      },
+      {
+        "word": "truyền_đạt",
+        "score": 0.2
+      },
+      {
+        "word": "của",
+        "score": -0.333
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "dễ",
+        "score": 0.846
+      },
+      {
+        "word": "hiểu",
+        "score": 0.667
+      },
+      {
+        "word": "hơn",
+        "score": -0.385
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "với",
+        "score": 0.333
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "thiếu",
+        "score": -1.0
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      },
+      {
+        "word": "giảng_viên",
+        "score": 0.75
+      }
+    ]
+  },
+  {
+    "text": "cô wzjwz62 có phương pháp giảng dạy theo em là phù hợp với đặc thù của môn anh văn , cô luôn tạo ra những hoạt động dạy học đầy hứng thú và luôn bảo đảm kiến thức được truyền tải đến sinh viên một cách tốt nhất , đúng và đầy đủ nhất .",
+    "true_label": 1,
+    "predicted_label": 1,
+    "score": 2.0580000000000003,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "cô",
+        "score": 0.4
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "giảng_dạy",
+        "score": 0.714
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "với",
+        "score": 0.333
+      },
+      {
+        "word": "của",
+        "score": -0.333
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "cô",
+        "score": 0.4
+      },
+      {
+        "word": "tạo",
+        "score": 1.0
+      },
+      {
+        "word": "ra",
+        "score": -1.0
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "tốt",
+        "score": 0.455
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      }
+    ]
+  },
+  {
+    "text": "đưa ra rất nhiều bài tập trong tiết học kèm với sửa bài đầy đủ giúp sinh viên hiểu rõ và củng cố lượng kiến thức đã học được , cũng như để chuẩn bị tốt cho bài thi .",
+    "true_label": 1,
+    "predicted_label": 0,
+    "score": -2.351,
+    "correct": false,
+    "word_scores": [
+      {
+        "word": "ra",
+        "score": -1.0
+      },
+      {
+        "word": "rất",
+        "score": 0.429
+      },
+      {
+        "word": "nhiều",
+        "score": -0.091
+      },
+      {
+        "word": "bài_tập",
+        "score": -0.75
+      },
+      {
+        "word": "trong",
+        "score": -0.111
+      },
+      {
+        "word": "với",
+        "score": 0.333
+      },
+      {
+        "word": "sửa",
+        "score": -1.0
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      },
+      {
+        "word": "giúp",
+        "score": 0.2
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "hiểu",
+        "score": 0.667
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "để",
+        "score": -0.429
+      },
+      {
+        "word": "tốt",
+        "score": 0.455
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      },
+      {
+        "word": "thi",
+        "score": -1.0
+      }
+    ]
+  },
+  {
+    "text": "môn học là kiểm chứng phần mềm , nhưng tất cả nội dung giảng dạy chỉ là lý thuyết suông , có chăng là một số phần mềm có thể được sử dụng trong thực tiễn , nhưng sự tìm hiểu chỉ dừng lại ở mức độ \" giới thiệu \" của cấp độ sinh viên , các bài seminar do sinh viên trình bày hoàn toàn không đạt chất lượng , không truyền đạt được kiến thức , slide hơn 95% là chữ , một số không nhỏ là nội dung dịch từ sách ngoại văn , nhưng lại sai nghĩa , tối nghĩa .",
+    "true_label": 0,
+    "predicted_label": 0,
+    "score": -3.833000000000001,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "môn_học",
+        "score": -0.5
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "nội_dung",
+        "score": -0.5
+      },
+      {
+        "word": "giảng_dạy",
+        "score": 0.714
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": "sử_dụng",
+        "score": -0.5
+      },
+      {
+        "word": "trong",
+        "score": -0.111
+      },
+      {
+        "word": "thực_tiễn",
+        "score": 1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "sự",
+        "score": 1.0
+      },
+      {
+        "word": "lại",
+        "score": 0.2
+      },
+      {
+        "word": "\"",
+        "score": -1.0
+      },
+      {
+        "word": "\"",
+        "score": -1.0
+      },
+      {
+        "word": "của",
+        "score": -0.333
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "trình_bày",
+        "score": 1.0
+      },
+      {
+        "word": "chất_lượng",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "truyền_đạt",
+        "score": 0.2
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "hơn",
+        "score": -0.385
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "lại",
+        "score": 0.2
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      }
+    ]
+  },
+  {
+    "text": "đặc biệt cần thông tin cụ thể về những dụng cụ nào nhà trường phải có trách nhiệm cấp cho sinh viên và giảng viên , ví dụ như có trường hợp bút lông viết bảng xài qua vài học kỳ đã khô hết mực , bút mờ không viết được nhưng giảng viên và sinh viên không biết đến đâu để đổi hay thay bút mới nên dẫn đến có giảng viên đành nói chay , không ghi chép được gì , hoặc phải tự đi mua bút viết bảng mới để viết .",
+    "true_label": 0,
+    "predicted_label": 0,
+    "score": -0.3279999999999996,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "cần",
+        "score": -0.75
+      },
+      {
+        "word": "cụ_thể",
+        "score": -1.0
+      },
+      {
+        "word": "về",
+        "score": 0.5
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": "nào",
+        "score": -1.0
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "giảng_viên",
+        "score": 0.75
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": "giảng_viên",
+        "score": 0.75
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "để",
+        "score": -0.429
+      },
+      {
+        "word": "hay",
+        "score": 1.0
+      },
+      {
+        "word": "mới",
+        "score": -0.333
+      },
+      {
+        "word": "nên",
+        "score": -1.0
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "giảng_viên",
+        "score": 0.75
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "đi",
+        "score": -1.0
+      },
+      {
+        "word": "mới",
+        "score": -0.333
+      },
+      {
+        "word": "để",
+        "score": -0.429
+      }
+    ]
+  },
+  {
+    "text": "đem nhiều hình thức như học từ vựng qua một số hình ảnh , học ngữ pháp qua một số ví dụ cơ bản và một số dẫn chứng thực tế , luyện nói thường xuyên và hỗ trợ sinh viên tự tin khi nói tự tin trình bày vấn đề , luyện nghe thường xuyên hỗ trợ sinh viên có thể hiểu được vấn đề của bài nghe , hỗ trợ các phương pháp đọc viết và một số kỹ năng trong giao tiếp .",
+    "true_label": 1,
+    "predicted_label": 0,
+    "score": -1.0969999999999998,
+    "correct": false,
+    "word_scores": [
+      {
+        "word": "nhiều",
+        "score": -0.091
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "nói",
+        "score": -1.0
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "khi",
+        "score": -1.0
+      },
+      {
+        "word": "nói",
+        "score": -1.0
+      },
+      {
+        "word": "trình_bày",
+        "score": 1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "nghe",
+        "score": -1.0
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "hiểu",
+        "score": 0.667
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": "của",
+        "score": -0.333
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      },
+      {
+        "word": "nghe",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "kỹ_năng",
+        "score": 1.0
+      },
+      {
+        "word": "trong",
+        "score": -0.111
+      }
+    ]
+  },
+  {
+    "text": "thầy cho nghỉ quá nhiểu mà không sắp xếp giáo viên dạy thay , vì vậy dẫn tới việc học bù liên tiếp vào những ngày cuối , khi mà chúng em phải ôn tập những kiến thức khác , vẫn có một số buổi thông báo học bù nhưng sau đó lại thông báo nghỉ đột đột , dẫn tới bị ùn kiến thức , không ai ăn được một vạ gạo một ngày cả tên môn học là \" nhập môn công nghệ phần mềm \" nhưng kiến thức và cách đánh giá năng lực học sinh quá nặng nề , nếu là sinh viên các khoa như phần mềm , hệ thống thì có thể hiểu được , nhưng với những sinh viên khoa khoa học máy tính như chúng em vì đây là môn học bắt buộc thì thật là quá sức và những kiến thức thầy nói quá lạc lõng , mơ hồ .",
+    "true_label": 0,
+    "predicted_label": 0,
+    "score": -9.546,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "quá",
+        "score": -1.0
+      },
+      {
+        "word": "mà",
+        "score": -0.333
+      },
+      {
+        "word": "dạy",
+        "score": 0.6
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": "vào",
+        "score": -0.5
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "khi",
+        "score": -1.0
+      },
+      {
+        "word": "mà",
+        "score": -0.333
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "đó",
+        "score": -1.0
+      },
+      {
+        "word": "lại",
+        "score": 0.2
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": "một",
+        "score": -0.333
+      },
+      {
+        "word": "một",
+        "score": -0.333
+      },
+      {
+        "word": "môn_học",
+        "score": -0.5
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "\"",
+        "score": -1.0
+      },
+      {
+        "word": "\"",
+        "score": -1.0
+      },
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "học_sinh",
+        "score": 1.0
+      },
+      {
+        "word": "quá",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "nếu",
+        "score": -1.0
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "hiểu",
+        "score": 0.667
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "với",
+        "score": 0.333
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "môn_học",
+        "score": -0.5
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "nói",
+        "score": -1.0
+      },
+      {
+        "word": "quá",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      }
+    ]
+  },
+  {
+    "text": "giảng viên chưa nắm rõ chương trình , có khi không fix được lỗi để giảng cho sinh viên mà giao bài tập bắt sinh viên làm , trong khi giáo trình môn học gửi trên moodle không đáp ứng được lượng kiến thức cần thiết , còn quá sơ sài , không cụ thể , và đôi khi không có tài liệu luôn đặc biệt là về phần c .",
+    "true_label": 0,
+    "predicted_label": 0,
+    "score": -4.877000000000001,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "giảng_viên",
+        "score": 0.75
+      },
+      {
+        "word": "chương_trình",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": "để",
+        "score": -0.429
+      },
+      {
+        "word": "giảng",
+        "score": 0.667
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "mà",
+        "score": -0.333
+      },
+      {
+        "word": "bài_tập",
+        "score": -0.75
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "làm",
+        "score": -0.2
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "trong",
+        "score": -0.111
+      },
+      {
+        "word": "khi",
+        "score": -1.0
+      },
+      {
+        "word": "giáo_trình",
+        "score": 1.0
+      },
+      {
+        "word": "môn_học",
+        "score": -0.5
+      },
+      {
+        "word": "trên",
+        "score": -1.0
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "quá",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "cụ_thể",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "tài_liệu",
+        "score": -0.6
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "về",
+        "score": 0.5
+      },
+      {
+        "word": "phần",
+        "score": -1.0
+      }
+    ]
+  },
+  {
+    "text": "hy vọng kỳ sau bộ môn anh văn cải tiến phương pháp dạy , và giáo trình , cho sinh viên nghe nói nhiều hơn , đôi khi bảo sinh viên dịch một đoạn để kiểm tra từ vựng , em thấy giáo viên cũng thương cho sinh viên thảo thuận cặp để nói , nhưng thật sự các bạn không biết nói gì , ngoài việc dịch tiếng việt ghép nghĩa tiếng anh !",
+    "true_label": 0,
+    "predicted_label": 0,
+    "score": -2.0250000000000004,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "dạy",
+        "score": 0.6
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "giáo_trình",
+        "score": 1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "nghe",
+        "score": -1.0
+      },
+      {
+        "word": "nói",
+        "score": -1.0
+      },
+      {
+        "word": "nhiều",
+        "score": -0.091
+      },
+      {
+        "word": "hơn",
+        "score": -0.385
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "một",
+        "score": -0.333
+      },
+      {
+        "word": "để",
+        "score": -0.429
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "để",
+        "score": -0.429
+      },
+      {
+        "word": "nói",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      },
+      {
+        "word": "nói",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      }
+    ]
+  },
+  {
+    "text": "thầy nên hướng dẫn cụ thể về vấn đề đồ án , bọn em lúc làm đồ án không biết làm cái gì và đang làm cái gì , đến khi báo cáo thì tá hỏa lên không biết gì mà làm nữa , thành ra lên báo cáo không có vừa ý thầy , rồi thầy tạo quá nhiều áp lực cho bọn em , thi cử thôi cũng thấy sợ nữa , không biết thầy có thử đặt vị trí của thầy vào bọn em không nữa , 75 câu trắc nghiệm mà một câu có 2 - 3 đáp án đúng nữa có 75 phút , thầy thử nghĩ xem bọn em có nổi 3 - 4 điểm không ?",
+    "true_label": 0,
+    "predicted_label": 0,
+    "score": -0.7549999999999999,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "nên",
+        "score": -1.0
+      },
+      {
+        "word": "cụ_thể",
+        "score": -1.0
+      },
+      {
+        "word": "về",
+        "score": 0.5
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "làm",
+        "score": -0.2
+      },
+      {
+        "word": "làm",
+        "score": -0.2
+      },
+      {
+        "word": "cái",
+        "score": 1.0
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "làm",
+        "score": -0.2
+      },
+      {
+        "word": "cái",
+        "score": 1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "khi",
+        "score": -1.0
+      },
+      {
+        "word": "lên",
+        "score": 0.333
+      },
+      {
+        "word": "mà",
+        "score": -0.333
+      },
+      {
+        "word": "làm",
+        "score": -0.2
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "lên",
+        "score": 0.333
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "tạo",
+        "score": 1.0
+      },
+      {
+        "word": "quá",
+        "score": -1.0
+      },
+      {
+        "word": "nhiều",
+        "score": -0.091
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "của",
+        "score": -0.333
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "vào",
+        "score": -0.5
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "mà",
+        "score": -0.333
+      },
+      {
+        "word": "một",
+        "score": -0.333
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "nghĩ",
+        "score": -1.0
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      }
+    ]
+  },
+  {
+    "text": "bài tập thì không còn như thời cấp 3 chỉ có vài dạng cơ bản , số lượng cũng như độ khó ngày càng tăng , thời gian của sinh viên cũng chẳng phải dư dả , sinh viên cũng cần phải đầu tư cho các môn học khác , nên cách đưa ra những công thức trọng tâm , những bài tập cần và đủ của thầy khiến em một nữ sinh viên cảm thấy hứng thú hơn khi học vật lý , một học dường như chỉ dành cho các bạn nam .",
+    "true_label": 0,
+    "predicted_label": 0,
+    "score": -10.850999999999997,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "bài_tập",
+        "score": -0.75
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "số_lượng",
+        "score": -1.0
+      },
+      {
+        "word": "khó",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "thời_gian",
+        "score": -0.5
+      },
+      {
+        "word": "của",
+        "score": -0.333
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "cần",
+        "score": -0.75
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      },
+      {
+        "word": "môn_học",
+        "score": -0.5
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "nên",
+        "score": -1.0
+      },
+      {
+        "word": "ra",
+        "score": -1.0
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": "bài_tập",
+        "score": -0.75
+      },
+      {
+        "word": "cần",
+        "score": -0.75
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "của",
+        "score": -0.333
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "một",
+        "score": -0.333
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "hơn",
+        "score": -0.385
+      },
+      {
+        "word": "khi",
+        "score": -1.0
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "một",
+        "score": -0.333
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": "dành",
+        "score": -1.0
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      }
+    ]
+  },
+  {
+    "text": "kiến thức giảng hơi khó hiểu , nhưng giải bài tập hay hướng dẫn sinh viên làm bài thì dễ hiểu và còn tận tình chỉ bảo cho sinh viên những gì không biết , cô có thể nói lại , giảng lại một vấn đề vài lần nếu sinh viên vẫn chưa hiểu !",
+    "true_label": 1,
+    "predicted_label": 1,
+    "score": 3.277,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      },
+      {
+        "word": "khó",
+        "score": -1.0
+      },
+      {
+        "word": "hiểu",
+        "score": 0.667
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "bài_tập",
+        "score": -0.75
+      },
+      {
+        "word": "hay",
+        "score": 1.0
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "làm",
+        "score": -0.2
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      },
+      {
+        "word": "dễ",
+        "score": 0.846
+      },
+      {
+        "word": "hiểu",
+        "score": 0.667
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "cô",
+        "score": 0.4
+      },
+      {
+        "word": "nói",
+        "score": -1.0
+      },
+      {
+        "word": "lại",
+        "score": 0.2
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "giảng",
+        "score": 0.667
+      },
+      {
+        "word": "lại",
+        "score": 0.2
+      },
+      {
+        "word": "một",
+        "score": -0.333
+      },
+      {
+        "word": "nếu",
+        "score": -1.0
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "hiểu",
+        "score": 0.667
+      }
+    ]
+  },
+  {
+    "text": "thay đổi cách truyền đạt môn , thay vì giảng viên có giờ lên lớp giảng bài nhàm chán , sinh viên tiếp thu thụ động , ý kiến doubledot giảng viên chia nhỏ nhóm học tập , mỗi buổi sẽ đưa chủ đề của bài hôm đó và giải thích cách làm việc , cho thời gian sinh viên làm việc nhóm với sự giám xác của giảng viên , sau đó bốc thăm cho từng nhóm lên trình bày , sau đó giảng viên nhận xét cho điểm .",
+    "true_label": 0,
+    "predicted_label": 1,
+    "score": 6.146,
+    "correct": false,
+    "word_scores": [
+      {
+        "word": "truyền_đạt",
+        "score": 0.2
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "giảng_viên",
+        "score": 0.75
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "lên",
+        "score": 0.333
+      },
+      {
+        "word": "lớp",
+        "score": 0.333
+      },
+      {
+        "word": "giảng",
+        "score": 0.667
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "tiếp_thu",
+        "score": 0.5
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "doubledot",
+        "score": -0.5
+      },
+      {
+        "word": "giảng_viên",
+        "score": 0.75
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "của",
+        "score": -0.333
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      },
+      {
+        "word": "đó",
+        "score": -1.0
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "thời_gian",
+        "score": -0.5
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "với",
+        "score": 0.333
+      },
+      {
+        "word": "sự",
+        "score": 1.0
+      },
+      {
+        "word": "của",
+        "score": -0.333
+      },
+      {
+        "word": "giảng_viên",
+        "score": 0.75
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "đó",
+        "score": -1.0
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "lên",
+        "score": 0.333
+      },
+      {
+        "word": "trình_bày",
+        "score": 1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "đó",
+        "score": -1.0
+      },
+      {
+        "word": "giảng_viên",
+        "score": 0.75
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      }
+    ]
+  },
+  {
+    "text": "thứ nhất , môn mạch số quá \" hiếm \" tài liệu tham khảo ngay cả khi em tìm từ các nguồn trên internet , slide bài giảng thầy đưa ra không thể nào đáp ứng được khả năng tự nghiên cứu , tự học để rồi ứng dụng làm các bài tập mà thầy cho cuối cùng là làm các bài kiểm tra đánh giá .",
+    "true_label": 0,
+    "predicted_label": 0,
+    "score": -11.972999999999999,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "quá",
+        "score": -1.0
+      },
+      {
+        "word": "\"",
+        "score": -1.0
+      },
+      {
+        "word": "\"",
+        "score": -1.0
+      },
+      {
+        "word": "tài_liệu",
+        "score": -0.6
+      },
+      {
+        "word": "khi",
+        "score": -1.0
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      },
+      {
+        "word": "trên",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      },
+      {
+        "word": "giảng",
+        "score": 0.667
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "ra",
+        "score": -1.0
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": "để",
+        "score": -0.429
+      },
+      {
+        "word": "làm",
+        "score": -0.2
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      },
+      {
+        "word": "bài_tập",
+        "score": -0.75
+      },
+      {
+        "word": "mà",
+        "score": -0.333
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "làm",
+        "score": -0.2
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      }
+    ]
+  },
+  {
+    "text": "theo ý kiến của em doubledot nếu như đầu ra tốt nghiệp là bằng cấp theo các chương trình ngoại ngữ bằng cấp toeic hay ielts thì em nghĩ là nên để phần đó cho các bạn sinh viên tự lo vì học av1 , av2 , av3 rồi lại phải học thêm mấy cái toeic với ielts thì mất một khoảng thời gian .",
+    "true_label": 0,
+    "predicted_label": 0,
+    "score": -9.283999999999999,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "của",
+        "score": -0.333
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "doubledot",
+        "score": -0.5
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      },
+      {
+        "word": "chương_trình",
+        "score": -1.0
+      },
+      {
+        "word": "hay",
+        "score": 1.0
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "nghĩ",
+        "score": -1.0
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "nên",
+        "score": -1.0
+      },
+      {
+        "word": "để",
+        "score": -0.429
+      },
+      {
+        "word": "phần",
+        "score": -1.0
+      },
+      {
+        "word": "đó",
+        "score": -1.0
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "lại",
+        "score": 0.2
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": "thêm",
+        "score": -0.429
+      },
+      {
+        "word": "cái",
+        "score": 1.0
+      },
+      {
+        "word": "với",
+        "score": 0.333
+      },
+      {
+        "word": "một",
+        "score": -0.333
+      },
+      {
+        "word": "thời_gian",
+        "score": -0.5
+      }
+    ]
+  },
+  {
+    "text": "dù cô rất nhiệt tình , muốn truyền đạt nhiều hơn nữa cho sinh viên nhưng cô nên phân bố thời gian dạy hợp lý hơn và giảng những điều quan trọng , còn những điều bên lề để bổ sung kiến thức cho sinh viên thì cô nên để thời gian còn nhiều thì mới nói thêm , không nên lặp đi lặp lại quá nhiều một câu nói , gây tốn thời gian colonsmile .",
+    "true_label": 0,
+    "predicted_label": 0,
+    "score": -3.724,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "cô",
+        "score": 0.4
+      },
+      {
+        "word": "rất",
+        "score": 0.429
+      },
+      {
+        "word": "nhiệt_tình",
+        "score": 1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "truyền_đạt",
+        "score": 0.2
+      },
+      {
+        "word": "nhiều",
+        "score": -0.091
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "cô",
+        "score": 0.4
+      },
+      {
+        "word": "nên",
+        "score": -1.0
+      },
+      {
+        "word": "thời_gian",
+        "score": -0.5
+      },
+      {
+        "word": "dạy",
+        "score": 0.6
+      },
+      {
+        "word": "hơn",
+        "score": -0.385
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "giảng",
+        "score": 0.667
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": "để",
+        "score": -0.429
+      },
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "cô",
+        "score": 0.4
+      },
+      {
+        "word": "nên",
+        "score": -1.0
+      },
+      {
+        "word": "để",
+        "score": -0.429
+      },
+      {
+        "word": "thời_gian",
+        "score": -0.5
+      },
+      {
+        "word": "nhiều",
+        "score": -0.091
+      },
+      {
+        "word": "mới",
+        "score": -0.333
+      },
+      {
+        "word": "nói",
+        "score": -1.0
+      },
+      {
+        "word": "thêm",
+        "score": -0.429
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "nên",
+        "score": -1.0
+      },
+      {
+        "word": "quá",
+        "score": -1.0
+      },
+      {
+        "word": "nhiều",
+        "score": -0.091
+      },
+      {
+        "word": "một",
+        "score": -0.333
+      },
+      {
+        "word": "nói",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "thời_gian",
+        "score": -0.5
+      }
+    ]
+  },
+  {
+    "text": "sau khi đã học xong môn nhập môn điện tử , em thiết nghĩ môn học này cần có thêm những phần học về thực tế , để sinh viên chúng em có thêm động lực khi học những phần lý thuyết đôi khi \" khô khan \" và \" xa lạ \" đồng thời sẽ tạo được sự đam mê với bộ môn điện tử nói chung ngay từ những ngày đầu học \" nhập môn \" .",
+    "true_label": 0,
+    "predicted_label": 0,
+    "score": -9.059999999999999,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "khi",
+        "score": -1.0
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "môn_học",
+        "score": -0.5
+      },
+      {
+        "word": "cần",
+        "score": -0.75
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "thêm",
+        "score": -0.429
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": "phần",
+        "score": -1.0
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": "về",
+        "score": 0.5
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "để",
+        "score": -0.429
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "thêm",
+        "score": -0.429
+      },
+      {
+        "word": "động_lực",
+        "score": 1.0
+      },
+      {
+        "word": "khi",
+        "score": -1.0
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": "phần",
+        "score": -1.0
+      },
+      {
+        "word": "\"",
+        "score": -1.0
+      },
+      {
+        "word": "\"",
+        "score": -1.0
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "\"",
+        "score": -1.0
+      },
+      {
+        "word": "\"",
+        "score": -1.0
+      },
+      {
+        "word": "tạo",
+        "score": 1.0
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": "sự",
+        "score": 1.0
+      },
+      {
+        "word": "với",
+        "score": 0.333
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": "\"",
+        "score": -1.0
+      },
+      {
+        "word": "\"",
+        "score": -1.0
+      }
+    ]
+  },
+  {
+    "text": "thầy nhiệt tình và dễ thương , giúp em tìm tòi và hiểu những cái không có trong sách , nhờ thầy ôn tập mà em đã có đủ kiến thức để làm bài thi và có kiến thức căn bản sau này .",
+    "true_label": 1,
+    "predicted_label": 1,
+    "score": 2.598000000000001,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "nhiệt_tình",
+        "score": 1.0
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "giúp",
+        "score": 0.2
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "hiểu",
+        "score": 0.667
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": "cái",
+        "score": 1.0
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "trong",
+        "score": -0.111
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "mà",
+        "score": -0.333
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      },
+      {
+        "word": "để",
+        "score": -0.429
+      },
+      {
+        "word": "làm",
+        "score": -0.2
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      },
+      {
+        "word": "thi",
+        "score": -1.0
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      }
+    ]
+  },
+  {
+    "text": "giảng viên dạy hay truyền đạt được kiến thức đến sinh viên dễ hiểu , bài tập về nhà vừa sức , tuy nghiêm túc trong việc sửa bài nhưng cũng hay pha trò làm lớp học vui nhộn không bị áp lực .",
+    "true_label": 1,
+    "predicted_label": 1,
+    "score": 3.974,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "giảng_viên",
+        "score": 0.75
+      },
+      {
+        "word": "dạy",
+        "score": 0.6
+      },
+      {
+        "word": "hay",
+        "score": 1.0
+      },
+      {
+        "word": "truyền_đạt",
+        "score": 0.2
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "dễ",
+        "score": 0.846
+      },
+      {
+        "word": "hiểu",
+        "score": 0.667
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "bài_tập",
+        "score": -0.75
+      },
+      {
+        "word": "về",
+        "score": 0.5
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "trong",
+        "score": -0.111
+      },
+      {
+        "word": "sửa",
+        "score": -1.0
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      },
+      {
+        "word": "hay",
+        "score": 1.0
+      },
+      {
+        "word": "làm",
+        "score": -0.2
+      }
+    ]
+  },
+  {
+    "text": "thầy wzjwz310 có cách dạy dành cho những người chủ động và đam mê trong học tập , những người ham học hỏi , tìm hiểu , đam mê ( còn những bạn không có tinh thần hỏi thì sẽ khó học tốt được ) .",
+    "true_label": 1,
+    "predicted_label": 0,
+    "score": -0.2480000000000001,
+    "correct": false,
+    "word_scores": [
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "dạy",
+        "score": 0.6
+      },
+      {
+        "word": "dành",
+        "score": -1.0
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "trong",
+        "score": -0.111
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "khó",
+        "score": -1.0
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": "tốt",
+        "score": 0.455
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      }
+    ]
+  },
+  {
+    "text": "thầy rất nhiệt tình , giảng dễ hiểu , có rất nhiều trò chơi trong giờ học giúp sinh viên hiểu , củng cố lại bài và không bị nhàm chán ( ai là nghìn phú , rung chuông vàng , dot ) .",
+    "true_label": 1,
+    "predicted_label": 1,
+    "score": 6.603,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "rất",
+        "score": 0.429
+      },
+      {
+        "word": "nhiệt_tình",
+        "score": 1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "giảng",
+        "score": 0.667
+      },
+      {
+        "word": "dễ",
+        "score": 0.846
+      },
+      {
+        "word": "hiểu",
+        "score": 0.667
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "rất",
+        "score": 0.429
+      },
+      {
+        "word": "nhiều",
+        "score": -0.091
+      },
+      {
+        "word": "trong",
+        "score": -0.111
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": "giúp",
+        "score": 0.2
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "hiểu",
+        "score": 0.667
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "lại",
+        "score": 0.2
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      }
+    ]
+  },
+  {
+    "text": "đây là một thực hành và là một môn khó , có số tín chỉ bằng 2 lý thuyết nên giảng viên cần giảng một cách khái quát về bài học trước để sinh viên về nhà có thể tự thực hành , chứ chiếu đề lên và bắt sinh viên làm thì bị trống kiến thức .",
+    "true_label": 0,
+    "predicted_label": 0,
+    "score": -1.8920000000000001,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "một",
+        "score": -0.333
+      },
+      {
+        "word": "thực_hành",
+        "score": -1.0
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "một",
+        "score": -0.333
+      },
+      {
+        "word": "khó",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "nên",
+        "score": -1.0
+      },
+      {
+        "word": "giảng_viên",
+        "score": 0.75
+      },
+      {
+        "word": "cần",
+        "score": -0.75
+      },
+      {
+        "word": "giảng",
+        "score": 0.667
+      },
+      {
+        "word": "về",
+        "score": 0.5
+      },
+      {
+        "word": "bài_học",
+        "score": 1.0
+      },
+      {
+        "word": "trước",
+        "score": -0.333
+      },
+      {
+        "word": "để",
+        "score": -0.429
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "về",
+        "score": 0.5
+      },
+      {
+        "word": "thực_hành",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "lên",
+        "score": 0.333
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "làm",
+        "score": -0.2
+      },
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      }
+    ]
+  },
+  {
+    "text": "cho em xin đính chính bài phiếu khảo sát môn đại số tuyến tính của thầy wzjwz190 rất hoàn hảo , thầy rất tận tâm , tận lực với nghề , truyền cho sinh viên tất cả kiến thức mà thầy có , rất nhiệt tình , chu đáo , thảo luận sôi nổi , hồi âm kết quả qua mail rất nhanh , và giúp học sinh hiểu rất rõ về bài giảng , bài đánh giá của em về thầy có chút nhầm lẫn , mong nhà trường chỉnh lại giúp em .",
+    "true_label": 1,
+    "predicted_label": 1,
+    "score": 9.442,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      },
+      {
+        "word": "của",
+        "score": -0.333
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "rất",
+        "score": 0.429
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "rất",
+        "score": 0.429
+      },
+      {
+        "word": "tận_tâm",
+        "score": 1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "với",
+        "score": 0.333
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      },
+      {
+        "word": "mà",
+        "score": -0.333
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "rất",
+        "score": 0.429
+      },
+      {
+        "word": "nhiệt_tình",
+        "score": 1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "rất",
+        "score": 0.429
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "giúp",
+        "score": 0.2
+      },
+      {
+        "word": "học_sinh",
+        "score": 1.0
+      },
+      {
+        "word": "hiểu",
+        "score": 0.667
+      },
+      {
+        "word": "rất",
+        "score": 0.429
+      },
+      {
+        "word": "về",
+        "score": 0.5
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      },
+      {
+        "word": "giảng",
+        "score": 0.667
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      },
+      {
+        "word": "của",
+        "score": -0.333
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "về",
+        "score": 0.5
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "mong",
+        "score": -1.0
+      },
+      {
+        "word": "lại",
+        "score": 0.2
+      },
+      {
+        "word": "giúp",
+        "score": 0.2
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      }
+    ]
+  },
+  {
+    "text": "giảng viên dạy hay , tận tâm , vào đúng trọng tâm phần thi , có nhắc lại vào mỗi đầu giờ bài học tuần trước , chỉ cần đi học đầy đủ là có thể hiểu bài và thi được điểm tốt .",
+    "true_label": 1,
+    "predicted_label": 0,
+    "score": -0.14899999999999997,
+    "correct": false,
+    "word_scores": [
+      {
+        "word": "giảng_viên",
+        "score": 0.75
+      },
+      {
+        "word": "dạy",
+        "score": 0.6
+      },
+      {
+        "word": "hay",
+        "score": 1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "tận_tâm",
+        "score": 1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "vào",
+        "score": -0.5
+      },
+      {
+        "word": "phần",
+        "score": -1.0
+      },
+      {
+        "word": "thi",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "lại",
+        "score": 0.2
+      },
+      {
+        "word": "vào",
+        "score": -0.5
+      },
+      {
+        "word": "bài_học",
+        "score": 1.0
+      },
+      {
+        "word": "trước",
+        "score": -0.333
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "cần",
+        "score": -0.75
+      },
+      {
+        "word": "đi",
+        "score": -1.0
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "hiểu",
+        "score": 0.667
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "thi",
+        "score": -1.0
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": "tốt",
+        "score": 0.455
+      }
+    ]
+  },
+  {
+    "text": "sinh viên rất khó nắm bắt những gì giảng viên viết và ghi chú trên bảng , phần lớn chỉ có thể giảng dạy bằng máy chiếu , dù tốc độ không quá nhanh nhưng cũng chỉ là những dòng chữ lướt qua , khi về nhà lại phải tự mày mò học lại từ đầu tuy nói rằng nhiệm vụ của sinh viên là phải tìm hiểu bài trước khi đến lớp nhưng với việc giảng dạy trong một giảng đường rộng lớn đã khiến vai trò hỗ trợ của giảng viên trở nên mờ nhạt .",
+    "true_label": 0,
+    "predicted_label": 0,
+    "score": -3.9210000000000003,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "rất",
+        "score": 0.429
+      },
+      {
+        "word": "khó",
+        "score": -1.0
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": "giảng_viên",
+        "score": 0.75
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "trên",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "giảng_dạy",
+        "score": 0.714
+      },
+      {
+        "word": "máy_chiếu",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "quá",
+        "score": -1.0
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "khi",
+        "score": -1.0
+      },
+      {
+        "word": "về",
+        "score": 0.5
+      },
+      {
+        "word": "lại",
+        "score": 0.2
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": "lại",
+        "score": 0.2
+      },
+      {
+        "word": "nói",
+        "score": -1.0
+      },
+      {
+        "word": "của",
+        "score": -0.333
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "bài",
+        "score": -0.25
+      },
+      {
+        "word": "trước",
+        "score": -0.333
+      },
+      {
+        "word": "khi",
+        "score": -1.0
+      },
+      {
+        "word": "lớp",
+        "score": 0.333
+      },
+      {
+        "word": "với",
+        "score": 0.333
+      },
+      {
+        "word": "giảng_dạy",
+        "score": 0.714
+      },
+      {
+        "word": "trong",
+        "score": -0.111
+      },
+      {
+        "word": "một",
+        "score": -0.333
+      },
+      {
+        "word": "của",
+        "score": -0.333
+      },
+      {
+        "word": "giảng_viên",
+        "score": 0.75
+      }
+    ]
+  },
+  {
+    "text": "nội dung học chất lượng nhưng khá đơn giản , thầy sử dụng giờ trên lớp không hiệu quả , chủ yếu thầy vào lớp cho bài tập , giảng một xíu rồi ngồi đó , còn sinh viên giải bài tập tới cuối giờ , dù làm bài tập tới tuần cuối môn học nhưng vẫn không biết kết quả các bài tập mình từng làm là đúng hay sai vì thầy không công bố kết quả để cho thấy được sự sai sót của mình , dẫn đến trước khi thi các sinh viên có sự phân hoá về cách giải bài tập , không thống nhất .",
+    "true_label": 0,
+    "predicted_label": 0,
+    "score": -7.537999999999999,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "nội_dung",
+        "score": -0.5
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": "chất_lượng",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "sử_dụng",
+        "score": -0.5
+      },
+      {
+        "word": "trên",
+        "score": -1.0
+      },
+      {
+        "word": "lớp",
+        "score": 0.333
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "vào",
+        "score": -0.5
+      },
+      {
+        "word": "lớp",
+        "score": 0.333
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "bài_tập",
+        "score": -0.75
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "giảng",
+        "score": 0.667
+      },
+      {
+        "word": "một",
+        "score": -0.333
+      },
+      {
+        "word": "đó",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "bài_tập",
+        "score": -0.75
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "làm",
+        "score": -0.2
+      },
+      {
+        "word": "bài_tập",
+        "score": -0.75
+      },
+      {
+        "word": "môn_học",
+        "score": -0.5
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      },
+      {
+        "word": "bài_tập",
+        "score": -0.75
+      },
+      {
+        "word": "làm",
+        "score": -0.2
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": "hay",
+        "score": 1.0
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "để",
+        "score": -0.429
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": "sự",
+        "score": 1.0
+      },
+      {
+        "word": "của",
+        "score": -0.333
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "trước",
+        "score": -0.333
+      },
+      {
+        "word": "khi",
+        "score": -1.0
+      },
+      {
+        "word": "thi",
+        "score": -1.0
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "sự",
+        "score": 1.0
+      },
+      {
+        "word": "về",
+        "score": 0.5
+      },
+      {
+        "word": "bài_tập",
+        "score": -0.75
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      }
+    ]
+  },
+  {
+    "text": "em nhận thấy thầy wzjwz67 rất nhiệt tình trong việc giảng dạy , cung cấp rất nhiều thông tin thực tế cho sinh viên nhằm chuẩn bị kỹ năng khi đi ra ngoài làm việc , phương pháp học gắn sát thực tế , tuy đội lúc có gặp khó khăn nhưng cũng rất bổ ích .",
+    "true_label": 1,
+    "predicted_label": 1,
+    "score": 0.6969999999999998,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "rất",
+        "score": 0.429
+      },
+      {
+        "word": "nhiệt_tình",
+        "score": 1.0
+      },
+      {
+        "word": "trong",
+        "score": -0.111
+      },
+      {
+        "word": "giảng_dạy",
+        "score": 0.714
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "cung_cấp",
+        "score": -1.0
+      },
+      {
+        "word": "rất",
+        "score": 0.429
+      },
+      {
+        "word": "nhiều",
+        "score": -0.091
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "sinh_viên",
+        "score": 0.304
+      },
+      {
+        "word": "kỹ_năng",
+        "score": 1.0
+      },
+      {
+        "word": "khi",
+        "score": -1.0
+      },
+      {
+        "word": "đi",
+        "score": -1.0
+      },
+      {
+        "word": "ra",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "rất",
+        "score": 0.429
+      }
+    ]
+  },
+  {
+    "text": "nên phân bổ thời gian hợp thực hành sớm hơn , sau khi vào học chính khoảng một tháng , cần tránh các ngày thi giữa kỳ ngày lễ vì vừa rồi nhiều hôm thực hành trúng vào các ngày này , phòng thực hành còn nóng và bụi bặm , máy chiếu tuy vẫn thấy như là khá mờ , nếu ngồi xa hay trời sáng quá sẽ không thấy rõ .",
+    "true_label": 0,
+    "predicted_label": 0,
+    "score": -12.427999999999997,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "nên",
+        "score": -1.0
+      },
+      {
+        "word": "thời_gian",
+        "score": -0.5
+      },
+      {
+        "word": "thực_hành",
+        "score": -1.0
+      },
+      {
+        "word": "hơn",
+        "score": -0.385
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "khi",
+        "score": -1.0
+      },
+      {
+        "word": "vào",
+        "score": -0.5
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": "một",
+        "score": -0.333
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "cần",
+        "score": -0.75
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      },
+      {
+        "word": "thi",
+        "score": -1.0
+      },
+      {
+        "word": "nhiều",
+        "score": -0.091
+      },
+      {
+        "word": "thực_hành",
+        "score": -1.0
+      },
+      {
+        "word": "vào",
+        "score": -0.5
+      },
+      {
+        "word": "các",
+        "score": -0.857
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "phòng",
+        "score": -1.0
+      },
+      {
+        "word": "thực_hành",
+        "score": -1.0
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "máy_chiếu",
+        "score": -1.0
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "nếu",
+        "score": -1.0
+      },
+      {
+        "word": "hay",
+        "score": 1.0
+      },
+      {
+        "word": "quá",
+        "score": -1.0
+      }
+    ]
+  },
+  {
+    "text": "thầy dạy rất tận tâm và dễ hiểu , tuy bị mất căn bản nhập môn lập trình nhưng sau mỗi buổi học của thầy , em cảm thấy vô cùng hứng thú và có động lực hơn với môn lập trình hướng đối tượng nói riêng và những môn có liên quan đế lập trình khác nói chung .",
+    "true_label": 1,
+    "predicted_label": 1,
+    "score": 6.0680000000000005,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "dạy",
+        "score": 0.6
+      },
+      {
+        "word": "rất",
+        "score": 0.429
+      },
+      {
+        "word": "tận_tâm",
+        "score": 1.0
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "dễ",
+        "score": 0.846
+      },
+      {
+        "word": "hiểu",
+        "score": 0.667
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": "của",
+        "score": -0.333
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      },
+      {
+        "word": "động_lực",
+        "score": 1.0
+      },
+      {
+        "word": "hơn",
+        "score": -0.385
+      },
+      {
+        "word": "với",
+        "score": 0.333
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      },
+      {
+        "word": "có",
+        "score": 0.176
+      }
+    ]
+  },
+  {
+    "text": "giảng viên muốn cho bọn em hiểu được môi trường làm việc sau này là như thế nào , nhưng khi mà bọn còn đang trong thời gian đi học , còn chưa đủ kiến thức nền tảng thì không nên dạy và học theo kiểu như vậy , trong suốt quá trình môn học bọn em mơ hồ về việc thầy đang muốn truyền đạt điều gì đến bọn em và việc bọn em cần phải làm những gì !",
+    "true_label": 0,
+    "predicted_label": 0,
+    "score": -4.946,
+    "correct": true,
+    "word_scores": [
+      {
+        "word": "giảng_viên",
+        "score": 0.75
+      },
+      {
+        "word": "cho",
+        "score": -0.167
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "hiểu",
+        "score": 0.667
+      },
+      {
+        "word": "được",
+        "score": -0.6
+      },
+      {
+        "word": "là",
+        "score": -1.0
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "khi",
+        "score": -1.0
+      },
+      {
+        "word": "mà",
+        "score": -0.333
+      },
+      {
+        "word": "trong",
+        "score": -0.111
+      },
+      {
+        "word": "thời_gian",
+        "score": -0.5
+      },
+      {
+        "word": "đi",
+        "score": -1.0
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "kiến_thức",
+        "score": 0.2
+      },
+      {
+        "word": "nên",
+        "score": -1.0
+      },
+      {
+        "word": "dạy",
+        "score": 0.6
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "học",
+        "score": -0.167
+      },
+      {
+        "word": ",",
+        "score": 0.409
+      },
+      {
+        "word": "trong",
+        "score": -0.111
+      },
+      {
+        "word": "môn_học",
+        "score": -0.5
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "về",
+        "score": 0.5
+      },
+      {
+        "word": "thầy",
+        "score": 0.125
+      },
+      {
+        "word": "truyền_đạt",
+        "score": 0.2
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "và",
+        "score": 0.467
+      },
+      {
+        "word": "em",
+        "score": -0.6
+      },
+      {
+        "word": "cần",
+        "score": -0.75
+      },
+      {
+        "word": "làm",
+        "score": -0.2
+      },
+      {
+        "word": "những",
+        "score": -0.143
+      }
+    ]
+  }
+]
